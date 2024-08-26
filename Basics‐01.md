@@ -82,4 +82,14 @@ Key features of IAM:
    
 7.Phase of ethical hacking : 
           * Reconnaissance :* Reconnaissance also known as preparatory phase, is where the hackers gathers information about a target before launching an attack and is completed in phases prior to exploiting systems vulnerabilities.
-                            * One of the first phases of reconnaissance is dumpster diving.                             
+                            * One of the first phases of reconnaissance is dumpster diving.
+                            * It is during this phases that the hacker finds valuable information such as old passwords, names of important employees and performs an active reconnaissance to known how the organization functions.
+                            * As the next step the hacker complete the process called footprinting to collect data on the security postures, reduces the focus area such as finding out specific ip address, identify vulnerabilities with in the target systems and finally draw a network map to know exactly how the network infrastructure works to break into easily.
+                            * Footprinting provides important information such as the domain name, TCP & UDP services, systems names and passwords.
+         * Scanning : * The hacker identifies a quick way to gain access to the network and look for information.
+                      * pre-attack : The hacker scans the network for specific information based on the information gathered during the reconnaissance.
+                      * Port scanning / Sniffing : Include the use of dialers, port scanning, vulnerability scanning and other data gathering equipment.
+                      * Information extraction : The attackers collect information about ports, live machines and os details to launch an attack.
+        * Gain access : The hacker gains access to the systems, applications, networks and escalates their user privilege to control the systems connected to it.
+        * Maintain access : The hacker secures access to the organization rootkit and trojans and uses it to launch additional attacks on the network.
+        * Covering tracks and clearing tracks :* Covering tracks phase is the final stage of an attack where the hacker tries to avoid detection by removing evidence of their activity. Once the hacker gains access, they cover their tracks to escape the security personnel. They do this by clearing the cache and cookies, tampering the log files, and closing all the open ports.                             
