@@ -14,8 +14,10 @@ Important of cybersecurity :
              * Business of interruption 
 
 # 3.Types of cybersecurity?
+
 Types of cybersecurity : 6 types of cybersecurity.
-            * Network security : Network security is the practice of securing a computer network from unauthorized access or attacks. It includes the use of firewalls, intrusion detection and prevention systems, and virtual private networks (VPNs).network security is to protect a network’s infrastructure, including servers, routers, switches, and other network devices.
+
+    * Network security : Network security is the practice of securing a computer network from unauthorized access or attacks. It includes the use of firewalls, intrusion detection and prevention systems, and virtual private networks (VPNs).network security is to protect a network’s infrastructure, including servers, routers, switches, and other network devices.
 Key feature of network security : 
               * Network monitoring and management tools
               * Access control and authentication systems
