@@ -26,6 +26,7 @@ MAC address : MAC address stands for media access control. It is a permanent, ph
 
               4. Change your MAC address.
               * command- ifconfig (interface name) hw  ether (MAC address 12 digit)
+              * MAC address start with 00
 
 ![Parrot Os  Running  - Oracle VM VirtualBox 9_9_2024 8_56_33 PM](https://github.com/user-attachments/assets/d680fd44-f983-4fac-9ad0-49891dc3ffaa)
 
