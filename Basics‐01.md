@@ -17,22 +17,26 @@ Important of cybersecurity :
 
 Types of cybersecurity : 6 types of cybersecurity.
 
-    * Network security : Network security is the practice of securing a computer network from unauthorized access or attacks. It includes the use of firewalls, intrusion detection and prevention systems, and virtual private networks (VPNs).network security is to protect a network’s infrastructure, including servers, routers, switches, and other network devices.
+  Network security : Network security is the practice of securing a computer network from unauthorized access or attacks. It includes the use of firewalls, intrusion detection and prevention systems, and virtual private networks (VPNs).network security is to protect a network’s infrastructure, including servers, routers, switches, and other network devices.
+
 Key feature of network security : 
-              * Network monitoring and management tools
-              * Access control and authentication systems
-              * Data encryption and decryption methods
-              * Firewall technology
-              * Regular security audits
 
-           * Application security : Application security refers to the measures taken to secure software applications from cyber-attacks. It includes testing the code, identify vulnerabilities. Application security can be implemented at various stages of the software development life cycle, from planning to deployment.
-Key feature of application security : 
-              * Code review and vulnerability scanning
-              * Use of secure coding practices
-              * Implementation of secure authentication and authorization mechanisms
-              * Regular security testing and update
+               Network monitoring and management tools
+               Access control and authentication systems
+               Data encryption and decryption methods
+               Firewall technology
+               Regular security audits
 
-           * Information security : Information security involves the protection of digital information, such as data stored in databases, files, or other repositories. Information security ensures the confidentiality, integrity, and availability of data by protecting it from unauthorized access, disclosure, modification, or destruction. It includes various security measures such as access control, encryption, and backups.
+   Application security : Application security refers to the measures taken to secure software applications from cyber-attacks. It includes testing the code, identify vulnerabilities. Application security can be implemented at various stages of the software development life cycle, from planning to deployment.
+
+Key feature of application security :
+ 
+              Code review and vulnerability scanning
+              Use of secure coding practices
+              Implementation of secure authentication and authorization mechanisms
+              Regular security testing and update
+
+   Information security : Information security involves the protection of digital information, such as data stored in databases, files, or other repositories. Information security ensures the confidentiality, integrity, and availability of data by protecting it from unauthorized access, disclosure, modification, or destruction. It includes various security measures such as access control, encryption, and backups.
 Key features of information security : 
               * Use of access control mechanisms such as passwords, biometric verification, or two-factor authentication
               * Encryption of sensitive data at rest and in transit
@@ -47,22 +51,27 @@ Key features of cloud security :
               * Encryption of data at rest and in transit
               * Regular security audits and compliance checks
 
-           * Internet of things (IOT) security : The Internet of Things (IoT) refers to the network of connected devices, such as smartphones, smart homes, and wearables. IoT security involves securing the devices themselves, as well as the network that connects them. As the number of IoT devices increases, so does the risk of cyber-attacks.
-Key features of IoT security:
-              * Implementation of secure communication protocols
-              * Regular software updates and patches
-              * Use of strong authentication and access control mechanisms
-              * Data encryption and integrity checks
-              * Regular vulnerability assessments and penetration testing
+  Internet of things (IOT) security : The Internet of Things (IoT) refers to the network of connected devices, such as smartphones, smart homes, and wearables. IoT security involves securing the devices themselves, as well as the network that connects them. As the number of IoT devices increases, so does the risk of cyber-attacks.
 
-           * Identify and access management (IAM) security : Identity and Access Management (IAM) is the practice of managing user identities and controlling access to resources within an organization. IAM includes various security measures such as user authentication, authorization, and access control.
+Key features of IoT security:
+
+              Implementation of secure communication protocols
+              Regular software updates and patches
+              Use of strong authentication and access control mechanisms
+              Data encryption and integrity checks
+              Regular vulnerability assessments and penetration testing
+
+   Identify and access management (IAM) security : Identity and Access Management (IAM) is the practice of managing user identities and controlling access to resources within an organization. IAM includes various security measures such as user authentication, authorization, and access control.
+
 Key features of IAM:
-              * Use of strong authentication mechanisms such as biometric verification or two-factor authentication
-              * Implementation of role-based access control
-              * Regular security audits and compliance checks
-              * Implementation of password policies and regular password updates.
+
+              Use of strong authentication mechanisms such as biometric verification or two-factor authentication
+              Implementation of role-based access control
+              Regular security audits and compliance checks
+              Implementation of password policies and regular password updates.
 
 # 4.What is hacking?
+
 Hacking : Hacking is the act of exploiting weaknesses in a computer system or network to gain unauthorized access to data. It can involve identifying weaknesses, exploring information, and manipulating it for malicious or self-motivated reasons. Hacking can be used to compromise systems, steal data, disrupt communication, or spread viruses and malware.
 
 # 5.What is ethical hacking?
