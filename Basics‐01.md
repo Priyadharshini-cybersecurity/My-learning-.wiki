@@ -1,9 +1,12 @@
 # 1.what is cybersecurity?
-            Cybersecurity is the practice of protecting systems, networks, and data from digital attacks, unauthorized access, damage, or theft.
+     
+ Cybersecurity is the practice of protecting systems, networks, and data from digital attacks, unauthorized access, damage, or theft.
 It involves implementing measures and technologies to safeguard information from various threats like malware, phishing, hacking, and other forms of cyberattacks.
 
 # 2.Why cybersecurity is important in this generations?
+
 Important of cybersecurity : 
+
              * Production of confidential information
              * Compliance with regulations
              * Protection of reputation
