@@ -37,19 +37,23 @@ Key feature of application security :
               Regular security testing and update
 
    Information security : Information security involves the protection of digital information, such as data stored in databases, files, or other repositories. Information security ensures the confidentiality, integrity, and availability of data by protecting it from unauthorized access, disclosure, modification, or destruction. It includes various security measures such as access control, encryption, and backups.
-Key features of information security : 
-              * Use of access control mechanisms such as passwords, biometric verification, or two-factor authentication
-              * Encryption of sensitive data at rest and in transit
-              * Regular backups of critical data
-              * Implementation of disaster recovery and business continuity plans
-              * Monitoring and logging of system and network activity
 
-          * Cloud security : Cloud security refers to the protection of data and systems hosted on cloud platforms, such as Amazon Web Services (AWS), Microsoft Azure, and Google Cloud. Cloud security includes a combination of technical and administrative controls that aim to secure data stored in the cloud, as well as the cloud infrastructure itself.
-Key features of cloud security : 
-              * Use of secure cloud configurations and virtual private networks
-              * Implementation of identity and access management controls
-              * Encryption of data at rest and in transit
-              * Regular security audits and compliance checks
+Key features of information security : 
+
+               Use of access control mechanisms such as passwords, biometric verification, or two-factor authentication
+               Encryption of sensitive data at rest and in transit
+               Regular backups of critical data
+               Implementation of disaster recovery and business continuity plans
+               Monitoring and logging of system and network activity
+
+   Cloud security : Cloud security refers to the protection of data and systems hosted on cloud platforms, such as Amazon Web Services (AWS), Microsoft Azure, and Google Cloud. Cloud security includes a combination of technical and administrative controls that aim to secure data stored in the cloud, as well as the cloud infrastructure itself.
+
+Key features of cloud security :
+ 
+               Use of secure cloud configurations and virtual private networks
+               Implementation of identity and access management controls
+               Encryption of data at rest and in transit
+               Regular security audits and compliance checks
 
   Internet of things (IOT) security : The Internet of Things (IoT) refers to the network of connected devices, such as smartphones, smart homes, and wearables. IoT security involves securing the devices themselves, as well as the network that connects them. As the number of IoT devices increases, so does the risk of cyber-attacks.
 
