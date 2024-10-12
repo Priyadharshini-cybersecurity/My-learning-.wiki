@@ -83,6 +83,7 @@ Ethical hacking : Ethical hacking is a legal practice that involves using the sa
 
 # 6.Types of hackers?
 Types of hackers : 
+
           * Black hat hackers :* Seeking to gain unauthorized access to computer systems is the definition of black hat hackers.
                                * Black hat hackers are cyber criminals that illegally crack systems with malicious intent.
                                * Once a black hat hackers finds a security vulnerability, they try to exploit it, often by implanting a virus malware trojan. 
@@ -97,6 +98,7 @@ Types of hackers :
 
 # 7.Phase of ethical hacking?   
 Phase of ethical hacking : 
+
           * Reconnaissance :* Reconnaissance also known as preparatory phase, is where the hackers gathers information about a target before launching an attack and is completed in phases prior to exploiting systems vulnerabilities.
                             * One of the first phases of reconnaissance is dumpster diving.
                             * It is during this phases that the hacker finds valuable information such as old passwords, names of important employees and performs an active reconnaissance to known how the organization functions.
