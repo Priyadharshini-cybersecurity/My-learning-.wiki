@@ -1,6 +1,8 @@
 # What is computer networking?
 Two or more computer connecting with internet through sharing information, files, resources.
 
+![image](https://github.com/user-attachments/assets/1f054373-5cc2-4136-b933-3452b9dabeaf)
+
 
 # Types of network topology?
 1.Star topology : 
@@ -57,5 +59,16 @@ Similar to LAN network because it transmit data within a small area.
 MAN is a costly network, it provides efficient connectivity between devices across a wide geographical range.
 
 5.WAN : Wide area network.
+
+![image](https://github.com/user-attachments/assets/260c2d06-e985-4ad5-9ea6-0004056d7ec7)
+
+Corporation and international companies may use WAN to provide a common network.
+
+6.SAN : Storage area network.
+
+![image](https://github.com/user-attachments/assets/3bdbd318-5010-4a41-82e8-2387ef2ebecf)
+
+Is a network teams use to store mass amount of sensitive data. eg; Stores customer  information on a separate network to maintain the high speed of your main network.
+
 
    
