@@ -70,5 +70,37 @@ Corporation and international companies may use WAN to provide a common network.
 
 Is a network teams use to store mass amount of sensitive data. eg; Stores customer  information on a separate network to maintain the high speed of your main network.
 
+# How data communication over the network?
+
+        1.Circuit Switching
+        2.Packet Switching
+
+1.Circuit Switching : A dedicated communication path is established between two stations. The path follows a fixed sequence of intermediate links. A logical channel gets defined on each physical link.
+
+![image](https://github.com/user-attachments/assets/eac33af9-070b-4dae-aa38-b1b22cfe1447)
+
+               Circuit Switching establishment data bits sent continuously without any delay.
+
+Steps to communication : 
+       1.Connection establishment : Required before data transmission.
+       2.Data transfer : Transfer at minimum speed.
+       3.Connection termination : Required before data transmission is over, for deallocation of network resources.
+
+Two types : 
+          1.Virtual Circuit
+          2.Datagram
+
+Virtual circuit : Similar in concept to circuit switching a route is established before packet transmission starts. All packets follow the same path the path are not dedicated.
+Datagram : No route establishment ( no initial delay ). Packet transmitted as an independent entity. Doesn't maintain any history. Every intermediate node has to take routing decision dynamically makes use of a routing table. Every packet must contain source and destination address. Faster than virtual circuit for smaller number of packets and more flexible.
+
+2.Packet Switching : Modern form of long distance data communication. Network resources are not dedicated a link can be shared.
+
+![image](https://github.com/user-attachments/assets/5735cbb0-fb8d-49f3-a805-cf6252a1b38f)
+
+ 
+
+
 
    
+
+
