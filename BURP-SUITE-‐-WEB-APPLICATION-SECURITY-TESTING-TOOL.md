@@ -21,4 +21,7 @@ Step3: Click accept and click next button.
 Step4: lick start burp button. The dash board is open.
 ![burpsuite1 3](https://github.com/user-attachments/assets/7f3e6846-ed4b-4276-b9ab-38f0e46188ab)
 
-Step5:          
+Step5: Go to the linux setting and turn on the manual proxy.
+       Back to the browser and search any vulnerable website.
+       Back to the burp suite window, the packets are capture in the burp suite proxy dash board.
+          
