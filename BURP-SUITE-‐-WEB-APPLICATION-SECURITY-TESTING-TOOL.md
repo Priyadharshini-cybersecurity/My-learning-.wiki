@@ -35,6 +35,15 @@ Step6: Right click the terminal and click the " send to intruder " option.
 
 ![burpsuite1 6](https://github.com/user-attachments/assets/1c86235d-937e-4094-a4b5-618402fac60b)
 
-Step7: 
+Step7: Touch the '+' symbol and click the payload option.
+       Load the payload.
+
+![burp suite1 7](https://github.com/user-attachments/assets/b998aec4-a8e9-42c8-b4af-850f305815e6)
+
+Step8: Click the start attack button.
+
+
+
+
 
           
